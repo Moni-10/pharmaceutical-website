@@ -1,0 +1,3874 @@
+/* ── Product range equal-height cards ── */
+.mmw-product-card {
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+}
+
+.mmw-product-content {
+  display: flex !important;
+  flex: 1 1 auto !important;
+  flex-direction: column !important;
+}
+
+.mmw-product-content > p {
+  flex: 1 1 auto !important;
+}
+
+.mmw-product-actions {
+  margin-top: auto !important;
+}
+
+/* Tractor Showroom Sidebar */
+.tractor-wrapper {
+  font-family: "Segoe UI", "Roboto", Arial, sans-serif;
+}
+
+.tractor-heading {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--mmw-primary);
+  margin: 0 0 6px;
+  letter-spacing: 0.3px;
+}
+
+.tractor-underline {
+  width: 42px;
+  height: 3px;
+  background: var(--mmw-accent);
+  border-radius: 4px;
+  margin-bottom: 18px;
+}
+
+.tractor-subtitle {
+  font-size: 13px;
+  color: #4d5d52;
+  margin: -10px 0 14px;
+  line-height: 1.4;
+}
+
+.tractor-subtitle strong {
+  color: var(--mmw-primary);
+}
+
+.tractor-card {
+  background: #f0f5f1;
+  border: 1.5px solid var(--mmw-primary);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.07);
+}
+
+.tractor-state-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--mmw-primary);
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.tractor-state-header:hover {
+  opacity: 0.85;
+}
+
+.tractor-state-icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  color: #fff;
+  font-weight: 700;
+}
+
+.tractor-state-name {
+  flex: 1;
+  font-size: 15px;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 0.3px;
+}
+
+.tractor-state-body {
+  padding: 12px 16px 16px;
+}
+
+.tractor-city-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 12px;
+}
+
+.tractor-city-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--mmw-primary);
+  text-decoration: none;
+  padding: 4px 4px;
+  border-radius: 3px;
+  transition: background 0.2s, color 0.2s;
+  line-height: 1.3;
+}
+
+.tractor-city-link:hover {
+  background: rgba(244, 198, 0, 0.15);
+  color: var(--mmw-primary);
+  text-decoration: underline;
+}
+
+.tractor-city-active {
+  font-weight: 700;
+  background: rgba(244, 198, 0, 0.12);
+}
+
+.tractor-view-all {
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--mmw-primary);
+  border-bottom: 1px dashed var(--mmw-accent);
+  padding-bottom: 6px;
+  margin-bottom: 2px;
+}
+
+.tractor-view-all:hover {
+  border-bottom-style: solid;
+}
+
+.tractor-ext-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  color: #78909c;
+  flex-shrink: 0;
+}
+
+.tractor-ext-icon svg {
+  width: 11px;
+  height: 11px;
+  fill: currentColor;
+}
+
+/* Product page layout (injected) */
+.mmw-product-page-layout.has-tractor-sidebar > .auto-container {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 40px;
+  align-items: start;
+}
+
+.product-page-sidebar {
+  position: sticky;
+  top: 120px;
+}
+
+.product-page-sidebar .tractor-wrapper {
+  min-width: 0;
+}
+
+.mmw-location-city-directory {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(42px, 6vw, 72px) 0;
+  background:
+    radial-gradient(circle at 8% 10%, rgba(244, 198, 0, 0.13), transparent 26%),
+    radial-gradient(circle at 92% 88%, rgba(244, 198, 0, 0.09), transparent 28%),
+    #102f20;
+}
+
+.mmw-location-city-directory::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+.mmw-location-city-directory > .auto-container {
+  width: min(calc(100% - 40px), 1350px);
+  margin-inline: auto;
+}
+
+.mmw-location-city-directory .tractor-wrapper {
+  width: 100%;
+}
+
+.mmw-location-city-directory .tractor-heading {
+  color: #fff;
+  font-size: clamp(27px, 3vw, 40px);
+  line-height: 1.2;
+  text-align: center;
+}
+
+.mmw-location-city-directory .tractor-underline {
+  width: 66px;
+  height: 4px;
+  margin: 12px auto 22px;
+  background: #f4c600;
+}
+
+.mmw-location-city-directory .tractor-subtitle {
+  margin: -10px 0 28px;
+  color: #c6d4ca;
+  font-size: 15px;
+  text-align: center;
+}
+
+.mmw-location-city-directory .tractor-subtitle strong {
+  color: #f4c600;
+}
+
+.mmw-location-city-directory .tractor-card {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.97);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.22);
+}
+
+.mmw-location-city-directory .tractor-state-header {
+  justify-content: center;
+  min-height: 64px;
+  padding: 16px 24px;
+  border-top: 4px solid #f4c600;
+  background: linear-gradient(110deg, #173c27, #286442);
+}
+
+.mmw-location-city-directory .tractor-state-header:hover {
+  opacity: 1;
+  background: linear-gradient(110deg, #102f20, #1f5336);
+}
+
+.mmw-location-city-directory .tractor-state-icon {
+  width: 34px;
+  height: 34px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.17);
+  font-size: 14px;
+}
+
+.mmw-location-city-directory .tractor-state-name {
+  flex: 0 1 auto;
+  font-size: clamp(17px, 2vw, 22px);
+}
+
+.mmw-location-city-directory .tractor-state-body {
+  padding: clamp(20px, 3vw, 34px);
+}
+
+.mmw-location-city-directory .tractor-city-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.mmw-location-city-directory .tractor-city-link {
+  min-height: 46px;
+  padding: 10px 13px;
+  border: 1px solid #dbe5dd;
+  border-radius: 9px;
+  background: #f5f8f5;
+  color: #173c27;
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.mmw-location-city-directory .tractor-city-link:hover {
+  border-color: #f4c600;
+  background: #fff9dc;
+  color: #173c27;
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(20, 55, 35, 0.1);
+}
+
+.mmw-location-city-directory .tractor-city-active {
+  border-color: #d4ad00;
+  background: #fff8d1;
+  color: #173c27;
+}
+
+.mmw-location-city-directory .tractor-view-all {
+  border: 1px solid rgba(23, 60, 39, 0.2);
+  background: #e8f0e9;
+  color: #173c27;
+}
+
+.mmw-location-city-directory .tractor-ext-icon {
+  margin-left: auto;
+  color: #aa8900;
+}
+
+/* Technical blog additions */
+.mmw-blog-table-wrap {
+  width: 100%;
+  margin: 22px 0;
+  overflow-x: auto;
+}
+
+.mmw-blog-spec-table {
+  width: 100%;
+  min-width: 580px;
+  border-collapse: collapse;
+}
+
+.mmw-blog-spec-table th,
+.mmw-blog-spec-table td {
+  padding: 12px 14px;
+  border: 1px solid #dce5dc;
+  color: #4e5d53;
+  text-align: left;
+}
+
+.mmw-blog-spec-table th {
+  color: #fff;
+  background: #1a3925;
+}
+
+.mmw-blog-spec-table tr:nth-child(even) td {
+  background: #f5f8f4;
+}
+
+.mmw-blog-faq {
+  display: grid;
+  gap: 12px;
+}
+
+.mmw-blog-faq details {
+  padding: 16px 18px;
+  border: 1px solid #dce5dc;
+  border-radius: 8px;
+  background: #f8faf7;
+}
+
+.mmw-blog-faq summary {
+  color: #1a3925;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.mmw-blog-faq p {
+  margin: 10px 0 0;
+}
+
+.mmw-blog-article-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.mmw-blog-article-nav a {
+  padding: 10px 15px;
+  border-radius: 5px;
+  color: #1a3925;
+  background: #f4c600;
+  font-weight: 800;
+}
+
+/* Two-tone treatment is intentionally limited to primary section titles. */
+.mmw-home-section-title,
+.section-title > h1:not(.section-title-white),
+.section-title > h2:not(.section-title-white),
+.section-title > h3:not(.section-title-white),
+.mmw-products-simple-head > h2 {
+  color: #183c2a;
+}
+
+.mmw-location-city-directory .tractor-heading {
+  color: #fff;
+}
+
+.mmw-home-section-title > .mmw-heading-first-word,
+.section-title > h1:not(.section-title-white) > .mmw-heading-first-word,
+.section-title > h2:not(.section-title-white) > .mmw-heading-first-word,
+.section-title > h3:not(.section-title-white) > .mmw-heading-first-word,
+.mmw-products-simple-head > h2 > .mmw-heading-first-word,
+.mmw-location-city-directory .tractor-heading > .mmw-heading-first-word {
+  color: #c79f00;
+}
+
+@media (max-width: 1199px) {
+  .mmw-product-page-layout.has-tractor-sidebar > .auto-container {
+    grid-template-columns: 1fr 260px;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 991px) {
+  .mmw-product-page-layout.has-tractor-sidebar > .auto-container {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .product-page-main {
+    order: 1;
+  }
+
+  .product-page-sidebar {
+    order: 0;
+    position: static;
+  }
+
+  .product-page-sidebar .tractor-card {
+    max-width: 380px;
+  }
+
+  .mmw-location-city-directory .tractor-city-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575px) {
+  .product-page-sidebar .tractor-card {
+    max-width: 100%;
+  }
+
+  .mmw-location-city-directory > .auto-container {
+    width: min(calc(100% - 28px), 1350px);
+  }
+
+  .mmw-location-city-directory .tractor-city-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mmw-location-city-directory .tractor-state-header {
+    justify-content: flex-start;
+    min-height: 58px;
+    padding: 13px 16px;
+  }
+
+  .mmw-location-city-directory .tractor-state-body {
+    padding: 15px;
+  }
+}
+
+/* Server-rendered product expertise content. */
+.mmw-product-authority-content {
+  margin: clamp(38px, 5vw, 68px) 0;
+  padding: clamp(25px, 4vw, 46px);
+  border: 1px solid #dce6de;
+  border-radius: 18px;
+  background:
+    linear-gradient(135deg, rgba(244, 198, 0, 0.07), transparent 34%),
+    #fff;
+}
+
+.mmw-authority-intro {
+  margin: 0 auto 28px;
+}
+
+.mmw-authority-intro > h3 {
+  margin: 10px 0 16px;
+  color: #0a6d00;
+  font-size: clamp(24px, 2.3vw, 34px);
+  font-weight: 800;
+}
+
+.mmw-authority-intro > p,
+.mmw-authority-grid p {
+  color: #4c5d52;
+  line-height: 1.78;
+}
+
+.mmw-authority-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.mmw-authority-grid > article {
+  padding: clamp(19px, 2.5vw, 28px);
+  border-left: 3px solid #f4c600;
+  border-radius: 10px;
+  background: #f6f9f6;
+}
+
+.mmw-authority-grid h3 {
+  margin: 0 0 12px;
+  color: #0a6d00;
+  font-size: clamp(18px, 1.6vw, 23px);
+  line-height: 1.35;
+}
+
+.mmw-authority-grid strong,
+.mmw-authority-intro strong {
+  color: #173c27;
+  font-weight: 800;
+}
+
+.mmw-engineering-benefits {
+  margin-top: clamp(34px, 5vw, 58px);
+  padding-top: clamp(30px, 4vw, 44px);
+  border-top: 1px solid #dce6de;
+}
+
+.mmw-benefit-heading {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.mmw-benefit-heading h3 {
+  margin: 10px 0 0;
+  color: #0a6d00;
+  font-size: clamp(23px, 2.3vw, 34px);
+  font-weight: 800;
+}
+
+.mmw-benefit-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 0.85fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(20px, 3vw, 40px);
+}
+
+.mmw-benefit-column {
+  display: grid;
+  gap: 18px;
+}
+
+.mmw-benefit-column > article {
+  position: relative;
+  padding: 18px 20px;
+  border: 1px solid #dce6de;
+  border-radius: 10px;
+  background: #f7faf7;
+}
+
+.mmw-benefit-column > article::before {
+  position: absolute;
+  top: 19px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  content: "";
+  background: #f4c600;
+}
+
+.mmw-benefit-column:first-child > article {
+  padding-right: 29px;
+  text-align: right;
+}
+
+.mmw-benefit-column:first-child > article::before {
+  right: 13px;
+}
+
+.mmw-benefit-column:last-child > article {
+  padding-left: 29px;
+}
+
+.mmw-benefit-column:last-child > article::before {
+  left: 13px;
+}
+
+.mmw-benefit-column h4 {
+  margin: 0 0 7px;
+  color: #173c27;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.mmw-benefit-column p {
+  margin: 0;
+  color: #59695f;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.mmw-benefit-machine {
+  display: flex;
+  min-height: 430px;
+  margin: 0;
+  padding: 0;
+  border-radius: 140px 140px 18px 18px;
+  align-items: center;
+  overflow: hidden;
+  background: linear-gradient(180deg, #0a6d00, #173c27);
+}
+
+.mmw-benefit-machine img {
+  width: 100%;
+  height: 100%;
+  min-height: 430px;
+  object-fit: cover;
+  filter: drop-shadow(0 15px 20px rgba(0, 0, 0, 0.2));
+}
+
+/* Existing retained FAQ: image on one side, questions on the other. */
+.mmw-product-rich-content .mmw-product-faq {
+  position: relative;
+  min-height: 470px;
+  margin-top: 42px;
+  padding: clamp(25px, 3vw, 38px) clamp(22px, 3vw, 38px) clamp(25px, 3vw, 38px) 46%;
+  border: 1px solid #dce6de;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.mmw-product-rich-content .mmw-product-faq::before {
+  position: absolute;
+  inset: 0 57% 0 0;
+  content: "";
+  background:
+    linear-gradient(rgba(9, 41, 24, 0.12), rgba(9, 41, 24, 0.12)),
+    url("../images/process/pharma-foil-rolls-catalog.webp") center / cover no-repeat;
+}
+
+.mmw-product-rich-content .mmw-product-faq > h3 {
+  color: #0a6d00;
+}
+
+/* Existing retained Why Choose block: pharma image treatment, no extra duplicate section. */
+.mmw-product-description.mmw-why-choose-product {
+  position: relative;
+  min-height: 330px;
+  padding: clamp(30px, 5vw, 58px) 48% clamp(30px, 5vw, 58px) clamp(25px, 4vw, 48px);
+  border-radius: 18px;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, #f3f8f4 0 54%, transparent 74%),
+    url("../images/process/pharma-machine-with-output.webp") right center / 53% 100% no-repeat;
+}
+
+.mmw-product-description.mmw-why-choose-product > h3 {
+  color: #0a6d00;
+}
+
+@media (max-width: 767px) {
+  .mmw-authority-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mmw-benefit-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .mmw-benefit-machine {
+    order: -1;
+    min-height: 300px;
+    max-width: 390px;
+    margin: 0 auto;
+    border-radius: 100px 100px 16px 16px;
+  }
+
+  .mmw-benefit-machine img {
+    min-height: 300px;
+  }
+
+  .mmw-benefit-column:first-child > article,
+  .mmw-benefit-column:last-child > article {
+    padding: 17px 18px 17px 29px;
+    text-align: left;
+  }
+
+  .mmw-benefit-column:first-child > article::before,
+  .mmw-benefit-column:last-child > article::before {
+    right: auto;
+    left: 13px;
+  }
+
+  .mmw-product-rich-content .mmw-product-faq {
+    min-height: 0;
+    padding: 245px 18px 22px;
+  }
+
+  .mmw-product-rich-content .mmw-product-faq::before {
+    inset: 0 0 auto;
+    height: 220px;
+  }
+
+  .mmw-product-description.mmw-why-choose-product {
+    min-height: 0;
+    padding: 260px 22px 28px;
+    background:
+      linear-gradient(0deg, #f3f8f4 0 45%, transparent 72%),
+      url("../images/process/pharma-machine-with-output.webp") top center / 100% 280px no-repeat;
+  }
+}
+
+/* Location index: editorial copy and the relevant state cities side by side. */
+@media (min-width: 992px) {
+  .mmw-city-content-section.has-city-directory > .auto-container {
+    display: grid;
+    width: min(calc(100% - 48px), 1500px);
+    max-width: 1500px;
+    grid-template-columns: minmax(0, 1fr) minmax(330px, 390px);
+    align-items: start;
+    gap: clamp(28px, 3vw, 52px);
+  }
+
+  .mmw-location-city-directory.is-content-sidebar {
+    position: sticky;
+    top: 105px;
+  }
+}
+
+.mmw-location-city-directory.is-content-sidebar {
+  padding: 0;
+  overflow: visible;
+  background: transparent;
+}
+
+.mmw-location-city-directory.is-content-sidebar::before {
+  display: none;
+}
+
+.mmw-location-city-directory.is-content-sidebar > .auto-container {
+  width: 100%;
+  padding: 0;
+}
+
+.mmw-location-city-directory.is-content-sidebar .tractor-heading {
+  color: #0a6d00;
+  font-size: clamp(23px, 2vw, 30px);
+}
+
+.mmw-location-city-directory.is-content-sidebar .tractor-subtitle {
+  color: #607067;
+}
+
+.mmw-location-city-directory.is-content-sidebar .tractor-city-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.mmw-location-city-directory.is-content-sidebar .tractor-state-body {
+  padding: 18px;
+}
+
+@media (max-width: 991px) {
+  .mmw-location-city-directory.is-content-sidebar {
+    margin-top: 35px;
+  }
+}
+
+@media (max-width: 575px) {
+  .mmw-location-city-directory.is-content-sidebar .tractor-city-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* FAQ-inspired homepage titles: natural wrapping, two colors and responsive rules. */
+#about .mmw-company-content h2,
+#machines .mmw-home-section-title,
+.mmw-foil-process > .auto-container > .mmw-home-section-title,
+.mmw-capabilities .mmw-capability-intro h2,
+.mmw-home-video-section .mmw-home-section-title,
+.mmw-home-industries h2,
+.mmw-benefit-heading .mmw-home-section-title,
+#testimonial .section-title h2,
+#faq .section-title h2,
+.cert-gallery-sec .mmw-home-section-title,
+.mmw-home-locations .mmw-home-section-title {
+  position: relative !important;
+  display: block !important;
+  width: fit-content !important;
+  margin-right: auto !important;
+  margin-bottom: 28px !important;
+  margin-left: auto !important;
+  padding: 0 78px 15px !important;
+  color: #0a6d00 !important;
+  background:
+    linear-gradient(#f4c600, #f4c600) bottom center / 56px 2px no-repeat !important;
+  font-size: clamp(24px, 2.2vw, 34px) !important;
+  font-weight: 800 !important;
+  line-height: 1.24 !important;
+  text-align: center !important;
+}
+
+#about .mmw-company-content h2::before,
+#about .mmw-company-content h2::after,
+#machines .mmw-home-section-title::before,
+#machines .mmw-home-section-title::after,
+.mmw-foil-process > .auto-container > .mmw-home-section-title::before,
+.mmw-foil-process > .auto-container > .mmw-home-section-title::after,
+.mmw-capabilities .mmw-capability-intro h2::before,
+.mmw-capabilities .mmw-capability-intro h2::after,
+.mmw-home-video-section .mmw-home-section-title::before,
+.mmw-home-video-section .mmw-home-section-title::after,
+.mmw-home-industries h2::before,
+.mmw-home-industries h2::after,
+.mmw-benefit-heading .mmw-home-section-title::before,
+.mmw-benefit-heading .mmw-home-section-title::after,
+#testimonial .section-title h2::before,
+#testimonial .section-title h2::after,
+#faq .section-title h2::before,
+#faq .section-title h2::after,
+.cert-gallery-sec .mmw-home-section-title::before,
+.cert-gallery-sec .mmw-home-section-title::after,
+.mmw-home-locations .mmw-home-section-title::before,
+.mmw-home-locations .mmw-home-section-title::after {
+  position: absolute !important;
+  top: calc(50% - 7px) !important;
+  display: block !important;
+  width: 54px !important;
+  height: 1px !important;
+  margin: 0 !important;
+  content: "" !important;
+  background: #0a6d00 !important;
+  transform: none !important;
+}
+
+#about .mmw-company-content h2::before,
+#machines .mmw-home-section-title::before,
+.mmw-foil-process > .auto-container > .mmw-home-section-title::before,
+.mmw-capabilities .mmw-capability-intro h2::before,
+.mmw-home-video-section .mmw-home-section-title::before,
+.mmw-home-industries h2::before,
+.mmw-benefit-heading .mmw-home-section-title::before,
+#testimonial .section-title h2::before,
+#faq .section-title h2::before,
+.cert-gallery-sec .mmw-home-section-title::before,
+.mmw-home-locations .mmw-home-section-title::before {
+  left: 8px !important;
+}
+
+#about .mmw-company-content h2::after,
+#machines .mmw-home-section-title::after,
+.mmw-foil-process > .auto-container > .mmw-home-section-title::after,
+.mmw-capabilities .mmw-capability-intro h2::after,
+.mmw-home-video-section .mmw-home-section-title::after,
+.mmw-home-industries h2::after,
+.mmw-benefit-heading .mmw-home-section-title::after,
+#testimonial .section-title h2::after,
+#faq .section-title h2::after,
+.cert-gallery-sec .mmw-home-section-title::after,
+.mmw-home-locations .mmw-home-section-title::after {
+  right: 8px !important;
+  left: auto !important;
+}
+
+#about .mmw-company-content h2 > .mmw-heading-first-word,
+#machines .mmw-home-section-title > .mmw-heading-first-word,
+.mmw-foil-process .mmw-home-section-title > .mmw-heading-first-word,
+.mmw-capabilities .mmw-capability-intro h2 > .mmw-heading-first-word,
+.mmw-home-video-section .mmw-home-section-title > .mmw-heading-first-word,
+.mmw-home-industries h2 > .mmw-heading-first-word,
+.mmw-benefit-heading .mmw-home-section-title > .mmw-heading-first-word,
+#testimonial .section-title h2 > .mmw-heading-first-word,
+#faq .section-title h2 > .mmw-heading-first-word,
+.cert-gallery-sec .mmw-home-section-title > .mmw-heading-first-word,
+.mmw-home-locations .mmw-home-section-title > .mmw-heading-first-word {
+  color: #f4c600 !important;
+}
+
+/* Use the available desktop width instead of retaining large calculated gutters. */
+@media (min-width: 992px) {
+  #about > .auto-container,
+  #machines > .auto-container,
+  .mmw-foil-process > .auto-container,
+  .mmw-capabilities > .auto-container,
+  .mmw-home-industries > .auto-container,
+  .mmw-home-locations > .auto-container {
+    width: min(calc(100% - 48px), 1500px) !important;
+    max-width: 1500px !important;
+    padding-right: 18px !important;
+    padding-left: 18px !important;
+  }
+}
+
+@media (max-width: 575px) {
+  #about .mmw-company-content h2,
+  #machines .mmw-home-section-title,
+  .mmw-foil-process > .auto-container > .mmw-home-section-title,
+  .mmw-capabilities .mmw-capability-intro h2,
+  .mmw-home-video-section .mmw-home-section-title,
+  .mmw-home-industries h2,
+  .mmw-benefit-heading .mmw-home-section-title,
+  #testimonial .section-title h2,
+  #faq .section-title h2,
+  .cert-gallery-sec .mmw-home-section-title,
+  .mmw-home-locations .mmw-home-section-title {
+    padding-right: 42px !important;
+    padding-left: 42px !important;
+    font-size: 23px !important;
+  }
+
+  #about .mmw-company-content h2::before,
+  #about .mmw-company-content h2::after,
+  #machines .mmw-home-section-title::before,
+  #machines .mmw-home-section-title::after,
+  .mmw-foil-process > .auto-container > .mmw-home-section-title::before,
+  .mmw-foil-process > .auto-container > .mmw-home-section-title::after,
+  .mmw-capabilities .mmw-capability-intro h2::before,
+  .mmw-capabilities .mmw-capability-intro h2::after,
+  .mmw-home-video-section .mmw-home-section-title::before,
+  .mmw-home-video-section .mmw-home-section-title::after,
+  .mmw-home-industries h2::before,
+  .mmw-home-industries h2::after,
+  .mmw-benefit-heading .mmw-home-section-title::before,
+  .mmw-benefit-heading .mmw-home-section-title::after,
+  #testimonial .section-title h2::before,
+  #testimonial .section-title h2::after,
+  #faq .section-title h2::before,
+  #faq .section-title h2::after,
+  .cert-gallery-sec .mmw-home-section-title::before,
+  .cert-gallery-sec .mmw-home-section-title::after,
+  .mmw-home-locations .mmw-home-section-title::before,
+  .mmw-home-locations .mmw-home-section-title::after {
+    width: 27px !important;
+  }
+}
+
+/* Listing page image fix — normal cursor when venobox removed */
+.mmw-products-simple-image:not(.venobox) {
+  cursor: default !important;
+}
+
+/* Responsive thumbnail grid — prevent overflow on small screens */
+@media (max-width: 480px) {
+  .mmw-product-thumbs {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 8px !important;
+  }
+  .mmw-product-thumbs img {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 100/82 !important;
+    padding: 4px !important;
+  }
+}
+
+/* Product page layout — avoid overlap on small screens */
+@media (max-width: 768px) {
+  .mmw-product-main-image img {
+    max-width: 100% !important;
+    height: auto !important;
+  }
+  .mmw-products-page .mmw-products-simple-body {
+    min-height: 0 !important;
+  }
+}
+
+/* ── Related products: 3 cards per row ── */
+.mmw-related-product-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+/* Tablet */
+@media (max-width:991px){
+    .mmw-related-product-grid{
+        grid-template-columns:repeat(2, minmax(0,1fr)) !important;
+    }
+}
+
+/* Mobile - Only 1 Card */
+@media (max-width:767px){
+    .mmw-related-product-grid{
+        grid-template-columns:1fr !important;
+    }
+}
+/* ── YouTube videos: bigger size ── */
+.mmw-product-video-cards .mmw-youtube-frame {
+  aspect-ratio: 16 / 10 !important;
+}
+
+/* ── Gallery popup (custom lightbox) ── */
+.mmw-product-main-image,
+.mmw-product-main-image img {
+  cursor: zoom-in;
+}
+
+.mmw-gallery-open {
+  overflow: hidden !important;
+}
+
+.mmw-gallery-overlay {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 2147483000 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  padding: clamp(18px, 4vw, 54px) !important;
+  background: rgba(0, 0, 0, 0.84) !important;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s, visibility 0.3s;
+  cursor: zoom-out;
+}
+
+.mmw-gallery-overlay.active {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.mmw-gallery-popup {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: auto !important;
+  max-width: min(94vw, 1180px) !important;
+  max-height: 88vh !important;
+  margin: auto !important;
+  background: transparent !important;
+  border-radius: 10px;
+  overflow: visible !important;
+  cursor: zoom-out;
+  box-shadow: none !important;
+}
+
+.mmw-gallery-close {
+  position: fixed !important;
+  top: 22px !important;
+  right: 24px !important;
+  z-index: 2147483001 !important;
+  width: 44px;
+  height: 44px;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  font-size: 42px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.mmw-gallery-close:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: scale(1.1);
+}
+
+.mmw-gallery-image {
+  display: block !important;
+  width: auto !important;
+  height: auto !important;
+  max-width: min(94vw, 1180px) !important;
+  max-height: 86vh !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  margin: auto !important;
+  background: transparent !important;
+  border-radius: 8px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.38);
+}
+
+/* ── Thumbnails: bigger, clear, no stretch ── */
+.mmw-product-thumbs {
+  grid-template-columns: repeat(4, 100px) !important;
+  gap: 12px !important;
+}
+
+.mmw-product-thumbs img {
+  width: 100px !important;
+  height: 82px !important;
+  padding: 6px !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  border-radius: 6px !important;
+  background: #f9fbf8 !important;
+  border: 1px solid rgba(26, 57, 37, 0.14) !important;
+  cursor: pointer !important;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.mmw-product-thumbs img:hover {
+  border-color: rgba(244, 198, 0, 0.5) !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+/* ── Active thumbnail yellow border ── */
+.mmw-product-thumbs img.is-active {
+  border-color: #f4c600 !important;
+  outline: 2px solid #f4c600 !important;
+  outline-offset: -1px !important;
+}
+
+/* ── Product profile & gallery polish ── */
+.mmw-product-profile-top {
+  gap: 40px;
+}
+
+.mmw-product-gallery {
+  background: #f9fbf9;
+  border-radius: 12px;
+  padding: 24px;
+  border: 1px solid rgba(26, 57, 37, 0.08);
+}
+
+.mmw-product-gallery .mmw-product-main-image {
+  min-height: clamp(285px, 28vw, 390px) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #f8fbf7 !important;
+}
+
+.mmw-product-gallery .mmw-product-main-image img {
+  width: 100% !important;
+  height: clamp(285px, 28vw, 390px) !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  transform: scale(1.08);
+  transition: transform 0.25s ease;
+}
+
+.mmw-product-info .mmw-product-generated-copy {
+  margin-top: 12px !important;
+  color: #314238 !important;
+  line-height: 1.72 !important;
+}
+
+.mmw-product-info h2 {
+  font-size: 28px;
+  font-weight: 900;
+  color: #1a3925;
+  line-height: 1.2;
+  margin-bottom: 14px;
+}
+
+.mmw-product-info > span {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 4px 12px;
+  background: #f4c600;
+  color: #1a3925;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-radius: 3px;
+}
+
+.mmw-product-info .mmw-product-description-short {
+  color: #4a5a4e;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.mmw-product-actions .mmw-product-enquiry {
+  background: #1a3925;
+  color: #fff;
+  border-radius: 6px;
+  padding: 11px 26px;
+  font-weight: 700;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  transition: background 0.25s, transform 0.2s;
+}
+
+.mmw-product-actions .mmw-product-enquiry:hover {
+  background: #0f2a1a;
+  transform: translateY(-2px);
+}
+
+/* ── Specs table polish ── */
+.mmw-product-spec-table {
+  margin-top: 40px;
+}
+
+.mmw-product-spec-table h3 {
+  font-size: 24px;
+  font-weight: 900;
+  color: #1a3925;
+  border-bottom: 3px solid #1a3925;
+  padding-bottom: 8px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.mmw-product-spec-table table {
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(26, 57, 37, 0.06);
+}
+
+.mmw-product-spec-table th {
+  padding: 14px 18px;
+  background: #1a3925;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.mmw-product-spec-table td {
+  padding: 14px 18px;
+  border: 1px solid rgba(26, 57, 37, 0.12);
+}
+
+.mmw-product-spec-table tr:nth-child(even) td {
+  background: #f7faf7;
+}
+
+/* ── Top columns (features / applications) polish ── */
+.mmw-product-top-columns {
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.mmw-product-top-col {
+  background: #f9fbf9;
+  border: 1px solid rgba(26, 57, 37, 0.08);
+  border-radius: 12px;
+  padding: 28px;
+  transition: box-shadow 0.3s;
+}
+
+.mmw-product-top-col:hover {
+  box-shadow: 0 8px 28px rgba(26, 57, 37, 0.06);
+}
+
+.mmw-product-top-col h4 {
+  font-size: 18px;
+  font-weight: 900;
+  color: #1a3925;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mmw-product-top-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mmw-product-top-col ul li {
+  position: relative;
+  padding: 6px 0 6px 18px;
+  color: #4a5a4e;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.mmw-product-top-col ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 14px;
+  width: 7px;
+  height: 7px;
+  background: #f4c600;
+  border-radius: 50%;
+}
+
+/* ── Rich content / description polish ── */
+.mmw-product-rich-content {
+  margin-top: 40px;
+}
+
+.mmw-product-rich-content h3 {
+  font-size: 24px;
+  font-weight: 900;
+  color: #1a3925;
+  border-bottom: 3px solid #1a3925;
+  padding-bottom: 8px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.mmw-product-rich-content .mmw-product-description {
+  background: #f9fbf9;
+  border: 1px solid rgba(26, 57, 37, 0.08);
+  border-radius: 12px;
+  padding: 30px;
+}
+
+.mmw-product-rich-content .mmw-product-description p {
+  color: #4a5a4e;
+  line-height: 1.85;
+  font-size: 15px;
+}
+
+/* ── FAQ polish ── */
+.mmw-product-faq {
+  margin-top: 40px;
+}
+
+.mmw-product-faq h3 {
+  font-size: 24px;
+  font-weight: 900;
+  color: #1a3925;
+  border-bottom: 3px solid #1a3925;
+  padding-bottom: 8px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.mmw-product-faq details {
+  margin-bottom: 10px;
+  padding: 16px 20px;
+  background: #ffffff;
+  border: 1px solid rgba(26, 57, 37, 0.1);
+  border-radius: 8px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.mmw-product-faq details:hover {
+  border-color: rgba(26, 57, 37, 0.2);
+  box-shadow: 0 4px 16px rgba(26, 57, 37, 0.04);
+}
+
+.mmw-product-faq details[open] {
+  border-color: rgba(26, 57, 37, 0.2);
+  box-shadow: 0 4px 16px rgba(26, 57, 37, 0.06);
+}
+
+.mmw-product-faq summary {
+  color: #1a3925;
+  font-weight: 900;
+  font-size: 15px;
+  cursor: pointer;
+  padding: 2px 0;
+}
+
+.mmw-product-faq p {
+  margin-top: 12px;
+  color: #526052;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+/* ── YouTube showcase polish ── */
+.mmw-youtube-showcase {
+  margin-top: 40px;
+}
+
+.mmw-youtube-showcase h3 {
+  font-size: 24px;
+  font-weight: 900;
+  color: #1a3925;
+  border-bottom: 3px solid #1a3925;
+  padding-bottom: 8px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.mmw-youtube-grid {
+  gap: 24px;
+}
+
+.mmw-youtube-embed-card {
+  border-radius: 10px;
+  border: 1px solid rgba(26, 57, 37, 0.1);
+  box-shadow: 0 8px 24px rgba(26, 57, 37, 0.06);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.mmw-youtube-embed-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 36px rgba(26, 57, 37, 0.1);
+}
+
+.mmw-youtube-frame {
+  border-radius: 10px 10px 0 0;
+}
+
+/* ── Output grid polish ── */
+.mmw-site-output-grid {
+  margin-top: 40px;
+}
+
+.mmw-site-output-grid article {
+  border: 1px solid rgba(26, 57, 37, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #f6faf5;
+  transition: box-shadow 0.3s;
+}
+
+.mmw-site-output-grid article:hover {
+  box-shadow: 0 8px 24px rgba(26, 57, 37, 0.06);
+}
+
+/* ── Related products polish ── */
+.mmw-related-product-images {
+  margin-top: 40px;
+}
+
+.mmw-related-product-images .mmw-products-simple-head h2 {
+  font-size: 24px;
+  font-weight: 900;
+  color: #1a3925;
+  border-bottom: 3px solid #1a3925;
+  padding-bottom: 8px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.mmw-related-product-grid {
+  gap: 24px;
+}
+
+.mmw-related-product-card {
+  border: 1px solid rgba(26, 57, 37, 0.08);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff;
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+.mmw-related-product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 36px rgba(26, 57, 37, 0.1);
+  border-color: rgba(26, 57, 37, 0.18);
+}
+
+/* ── Contact form input border fix ── */
+.mmw-contact-page .form-floating > .form-control {
+  border: 1px solid #d7e2d2 !important;
+  background: #f9fbf8 !important;
+}
+
+.mmw-contact-page .form-floating > .form-control:focus {
+  border-color: var(--mmw-primary) !important;
+  background: #fff !important;
+  box-shadow: 0 0 0 3px rgba(244, 198, 0, 0.36) !important;
+}
+
+/* Fix contact form box overflow/overlay */
+.mmw-contact-form-box {
+  overflow: visible !important;
+}
+
+.mmw-contact-form-box .form-floating {
+  overflow: visible;
+}
+
+/* ── Product detail card (replaces page banner) ── */
+.mmw-product-details-section {
+  padding-top: 30px;
+}
+
+.mmw-product-detail-card {
+  background: #fff;
+  border: 1px solid rgba(26, 57, 37, 0.14);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.mmw-product-detail-banner {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 36px;
+  padding: 0;
+}
+
+.mmw-product-detail-copy {
+  flex: 1 1 50%;
+  padding: 32px 0 32px 32px;
+  min-width: 0;
+}
+
+.mmw-product-detail-copy > span {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 4px 10px;
+  background: var(--mmw-accent);
+  color: var(--mmw-primary);
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.mmw-product-detail-copy h2 {
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--mmw-primary);
+  margin: 0 0 12px;
+  line-height: 1.25;
+}
+
+.mmw-product-detail-copy p {
+  font-size: 15px;
+  color: #4d5d52;
+  line-height: 1.6;
+  margin: 0 0 18px;
+}
+
+.mmw-product-detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.mmw-product-detail-actions .mmw-product-enquiry,
+.mmw-product-detail-actions .mmw-product-video {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.25s, transform 0.2s;
+}
+
+.mmw-product-detail-actions .mmw-product-enquiry {
+  background: var(--mmw-primary);
+  color: #fff;
+}
+
+.mmw-product-detail-actions .mmw-product-enquiry:hover {
+  background: #0f2a1a;
+  transform: translateY(-1px);
+}
+
+.mmw-product-detail-actions .mmw-product-video {
+  background: #f4f4f4;
+  color: var(--mmw-primary);
+  border: 1px solid rgba(26, 57, 37, 0.16);
+}
+
+.mmw-product-detail-actions .mmw-product-video:hover {
+  background: #e8e8e8;
+  transform: translateY(-1px);
+}
+
+.mmw-product-detail-image {
+  flex: 0 0 320px;
+  width: 320px;
+  margin: 0;
+  padding: 20px 20px 20px 0;
+}
+
+.mmw-product-detail-image a {
+  display: block;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #f6faf5;
+}
+
+.mmw-product-detail-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* ── Product detail banner (full-width about.php style bg) ── */
+.mmw-product-details-section {
+  position: relative;
+  width: 100%;
+  padding: 0;
+  background:
+    radial-gradient(circle at 82% 8%, rgba(244, 198, 0, 0.16), transparent 28%),
+    linear-gradient(105deg, rgba(26, 57, 37, 0.98) 0%, rgba(26, 57, 37, 0.94) 56%, rgba(244, 198, 0, 0.12) 100%);
+  overflow: hidden;
+}
+
+/* Digital grid overlay */
+.mmw-product-details-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 60px 60px;
+  background-position: -1px -1px;
+  pointer-events: none;
+}
+
+/* Glowing decorative accents */
+.mmw-product-details-section::after {
+  content: "";
+  position: absolute;
+  right: -120px;
+  top: -120px;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(244, 198, 0, 0.08), transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: mmwBannerPulse 5s ease-in-out infinite alternate;
+}
+
+.mmw-product-details-section > .auto-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.mmw-product-detail-card {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.mmw-product-detail-banner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(390px, 0.92fr) minmax(520px, 1.08fr);
+  align-items: center;
+  gap: clamp(18px, 3vw, 48px);
+  min-height: 600px;
+  padding: 40px 0;
+  overflow: hidden;
+}
+
+/* Floating tech circles */
+.mmw-product-detail-banner::before {
+  content: "";
+  position: absolute;
+  left: 42%;
+  bottom: -60px;
+  width: 220px;
+  height: 220px;
+  border: 1.5px solid rgba(244, 198, 0, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: mmwBannerFloat1 8s ease-in-out infinite;
+}
+
+.mmw-product-detail-banner::after {
+  content: "";
+  position: absolute;
+  right: 18%;
+  top: 10%;
+  width: 140px;
+  height: 140px;
+  background: radial-gradient(circle, rgba(121, 189, 132, 0.08), transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: mmwBannerFloat2 6s ease-in-out infinite alternate;
+}
+
+/* Diagonal accent line */
+.mmw-product-detail-banner .mmw-product-detail-copy::before {
+  content: "";
+  position: absolute;
+  left: -80px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(to bottom, transparent, rgba(244, 198, 0, 0.2), transparent);
+  pointer-events: none;
+}
+
+.mmw-product-detail-copy,
+.mmw-product-detail-image {
+  position: relative;
+  z-index: 1;
+}
+
+.mmw-product-detail-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-self: center;
+}
+
+.mmw-product-detail-copy > span {
+  display: inline-block;
+  align-self: flex-start;
+  margin-bottom: 14px;
+  padding: 6px 16px;
+  background: #f4c600;
+  color: #0d1f15;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  border-radius: 3px;
+}
+
+.mmw-product-detail-copy h1 {
+  margin: 0 0 18px;
+  font-size: clamp(26px, 3vw, 40px);
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 1.18;
+  text-shadow: 0 2px 30px rgba(0, 0, 0, 0.3);
+}
+
+.mmw-product-detail-copy p {
+  margin: 0 0 8px;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.75);
+  line-height: 1.6;
+  max-width: 580px;
+}
+
+.mmw-product-detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.mmw-product-detail-actions .mmw-product-enquiry,
+.mmw-product-detail-actions .mmw-product-video {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 32px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 6px;
+  border: 0;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.2s, box-shadow 0.25s;
+}
+
+.mmw-product-detail-actions .mmw-product-enquiry {
+  background: #f4c600;
+  color: #0d1f15;
+}
+
+.mmw-product-detail-actions .mmw-product-enquiry:hover {
+  background: #e0b800;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(244, 198, 0, 0.3);
+}
+
+.mmw-product-detail-actions .mmw-product-video {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(4px);
+}
+
+.mmw-product-detail-actions .mmw-product-video:hover {
+  background: rgba(255, 255, 255, 0.18);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.1);
+}
+
+.mmw-product-detail-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+}
+
+.mmw-product-detail-image a {
+  display: block;
+  width: 100%;
+  max-width: 620px;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.06);
+  border-radius: 10px;
+  transform: rotateY(-3deg) rotateX(1deg);
+  transition: transform 0.35s ease;
+}
+
+.mmw-product-detail-image a:hover {
+  transform: rotateY(0deg) rotateX(0deg);
+}
+
+.mmw-product-detail-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  object-fit: contain;
+  object-position: center;
+  filter: none !important;
+}
+
+@media (max-width: 991px) {
+  .mmw-product-detail-banner {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 40px 0;
+    min-height: auto;
+  }
+
+  .mmw-product-detail-copy h1 {
+    font-size: 26px;
+  }
+
+  .mmw-product-detail-image {
+    order: -1;
+    justify-content: center;
+  }
+
+  .mmw-product-detail-image a {
+    width: 100%;
+    max-width: 520px;
+    transform: none;
+  }
+
+  .mmw-product-detail-image img {
+    max-height: 360px;
+  }
+}
+
+@media (max-width: 575px) {
+  .mmw-product-details-section > .auto-container {
+    padding: 0 16px;
+  }
+
+  .mmw-product-detail-banner {
+    padding: 28px 0;
+    gap: 20px;
+  }
+
+  .mmw-product-detail-copy > span {
+    font-size: 10px;
+    padding: 4px 12px;
+  }
+
+  .mmw-product-detail-copy h1 {
+    font-size: 22px;
+    margin-bottom: 12px;
+  }
+
+  .mmw-product-detail-actions {
+    flex-direction: column;
+  }
+
+  .mmw-product-detail-actions .mmw-product-enquiry,
+  .mmw-product-detail-actions .mmw-product-video {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .mmw-product-detail-image a {
+    width: 100%;
+    max-width: 100%;
+    transform: none;
+  }
+
+  .mmw-product-detail-image img {
+    max-height: 250px;
+  }
+}
+
+@keyframes mmwBannerPulse {
+  0% { opacity: 0.6; transform: scale(1); }
+  100% { opacity: 1; transform: scale(1.08); }
+}
+
+@keyframes mmwBannerFloat1 {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-18px) rotate(5deg); }
+}
+
+@keyframes mmwBannerFloat2 {
+  0% { transform: translate(0, 0) scale(1); opacity: 0.5; }
+  100% { transform: translate(-20px, 12px) scale(1.1); opacity: 1; }
+}
+
+/* Animated image accents for the home hero and product page banner. */
+.mmw-machine-hero {
+  background:
+    radial-gradient(circle at 78% 32%, rgba(244, 198, 0, 0.22), transparent 24%),
+    radial-gradient(circle at 60% 78%, rgba(121, 189, 132, 0.22), transparent 25%),
+    linear-gradient(118deg, #eef8ef 0 48%, #ffffff 48% 100%) !important;
+}
+
+.mmw-machine-hero > .auto-container {
+  position: relative !important;
+  z-index: 3 !important;
+}
+
+.mmw-machine-slider {
+  min-height: clamp(520px, 66vh, 690px) !important;
+}
+
+.mmw-machine-slide {
+  align-items: center !important;
+  gap: clamp(24px, 3.4vw, 58px) !important;
+}
+
+.mmw-machine-content {
+  align-self: center !important;
+  color: #123421 !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+.mmw-machine-content h1 {
+  color: #0d2c1a !important;
+}
+
+.mmw-machine-content p {
+  color: #415447 !important;
+}
+
+.mmw-machine-hero::before,
+.mmw-machine-hero::after {
+  position: absolute;
+  content: "";
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.mmw-machine-hero::before {
+  right: 6%;
+  top: 8%;
+  width: clamp(220px, 22vw, 430px);
+  aspect-ratio: 1;
+  border: 1px solid rgba(26, 57, 37, 0.16);
+  box-shadow: 0 0 0 24px rgba(121, 189, 132, 0.08);
+  animation: mmwCircleFloat 7s ease-in-out infinite alternate;
+}
+
+.mmw-machine-hero::after {
+  left: 48%;
+  bottom: 9%;
+  width: clamp(130px, 13vw, 240px);
+  aspect-ratio: 1;
+  border: 2px dashed rgba(244, 198, 0, 0.32);
+  animation: mmwCircleSpin 22s linear infinite reverse;
+}
+
+.mmw-machine-image {
+  align-self: center !important;
+  position: relative !important;
+  z-index: 2 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: visible !important;
+  min-height: clamp(310px, 40vw, 560px) !important;
+}
+
+.mmw-machine-image::before,
+.mmw-machine-image::after {
+  position: absolute;
+  z-index: 0;
+  content: "";
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.mmw-machine-image::before {
+  width: clamp(250px, 32vw, 560px);
+  aspect-ratio: 1;
+  border: 2px dashed rgba(244, 198, 0, 0.28);
+  animation: mmwCircleSpin 19s linear infinite;
+}
+
+.mmw-machine-image::after {
+  right: 2%;
+  top: 15%;
+  width: clamp(120px, 13vw, 250px);
+  aspect-ratio: 1;
+  background: radial-gradient(circle, rgba(121, 189, 132, 0.24), rgba(121, 189, 132, 0) 70%);
+  animation: mmwCircleFloat 6s ease-in-out infinite alternate;
+}
+
+.mmw-machine-image img {
+  position: relative !important;
+  z-index: 1 !important;
+  width: min(112%, 860px) !important;
+  max-width: none !important;
+  max-height: min(610px, 68vh) !important;
+  filter: drop-shadow(0 24px 38px rgba(0, 0, 0, 0.22));
+}
+
+@media only screen and (max-width: 991px) {
+  .mmw-machine-slider {
+    min-height: auto !important;
+  }
+
+  .mmw-machine-slide {
+    align-items: center !important;
+    padding-bottom: 82px !important;
+  }
+
+  .mmw-machine-image {
+    min-height: clamp(260px, 56vw, 420px) !important;
+  }
+
+  .mmw-machine-dots {
+    bottom: 18px !important;
+  }
+}
+
+.mmw-machine-slide.active .mmw-machine-image img {
+  animation: mmwHeroImageFloat 5.2s ease-in-out infinite, mmwMachineGlow 4.4s ease-in-out infinite;
+}
+
+@keyframes mmwCircleSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes mmwCircleFloat {
+  from {
+    transform: translate3d(0, 0, 0) scale(0.96);
+    opacity: 0.72;
+  }
+  to {
+    transform: translate3d(-18px, 14px, 0) scale(1.06);
+    opacity: 1;
+  }
+}
+
+@keyframes mmwMachineGlow {
+  0%,
+  100% {
+    filter: drop-shadow(0 24px 38px rgba(0, 0, 0, 0.22));
+  }
+  50% {
+    filter: drop-shadow(0 28px 46px rgba(244, 198, 0, 0.24));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mmw-machine-hero::before,
+  .mmw-machine-hero::after,
+  .mmw-machine-image::before,
+  .mmw-machine-image::after,
+  .mmw-machine-slide.active .mmw-machine-image img {
+    animation: none !important;
+  }
+}
+
+/* Final heading conflict reset: generated first words stay typographic, never boxed. */
+.mmw-home-section-title .mmw-heading-first-word,
+.mmw-capability-intro h2 .mmw-heading-first-word,
+.mmw-home-industries h2 .mmw-heading-first-word {
+  display: inline !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.mmw-capabilities .mmw-capability-intro .mmw-home-section-title {
+  color: #fff !important;
+}
+
+.mmw-capabilities .mmw-capability-intro .mmw-home-section-title::before,
+.mmw-capabilities .mmw-capability-intro .mmw-home-section-title::after {
+  display: block !important;
+  background: #f4c600 !important;
+}
+
+.mmw-home-industries .mmw-home-section-title::before,
+.mmw-home-industries .mmw-home-section-title::after {
+  display: block !important;
+}
+
+.mmw-home-industries .mmw-home-section-title {
+  margin-bottom: 28px !important;
+}
+
+/* Final product header: pharma photograph, red title label, white breadcrumb strip. */
+.mmw-product-reference-header {
+  position: relative;
+  display: flex;
+  min-height: clamp(280px, 30vw, 410px);
+  padding: 45px 20px;
+  align-items: center;
+  overflow: hidden;
+  background:
+    linear-gradient(rgba(7, 26, 15, 0.55), rgba(7, 26, 15, 0.55)),
+    url("../images/process/pharma-packaging-products-banner.fast.webp") center / cover no-repeat;
+}
+
+.mmw-product-reference-header .auto-container {
+  display: flex;
+  width: min(100%, 1500px);
+  justify-content: center;
+}
+
+.mmw-product-reference-header h1 {
+  width: fit-content;
+  max-width: 1050px;
+  margin: 0;
+  padding: 11px 22px;
+  color: #1A3925;
+  background: #F4C600;
+  font-size: 25px;
+  font-weight: 850;
+  line-height: 1.15;
+  text-align: center;
+  text-shadow: none;
+}
+
+.mmw-product-breadcrumb-strip {
+  width: 100%;
+  border-bottom: 1px solid #dde4df;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(20, 55, 35, 0.08);
+}
+
+.mmw-product-breadcrumb-strip .auto-container {
+  width: min(calc(100% - 36px), 1500px);
+  max-width: 1500px;
+}
+
+.mmw-product-breadcrumb-strip .breadcrumb {
+  display: flex;
+  min-height: 54px;
+  padding: 0;
+  margin: 0;
+  align-items: center;
+  flex-wrap: wrap;
+  background: transparent;
+}
+
+.mmw-product-breadcrumb-strip .breadcrumb-item,
+.mmw-product-breadcrumb-strip .breadcrumb-item a {
+  color: #53645a;
+  font-size: 13px;
+  font-weight: 750;
+  text-transform: uppercase;
+}
+
+.mmw-product-breadcrumb-strip .breadcrumb-item.active {
+  color: #096B01;
+}
+
+/* Static three-card blog requested from the supplied reference. */
+.mmw-static-blog-page,
+.mmw-static-article-page {
+  padding: clamp(55px, 7vw, 90px) 20px;
+  background: #f8faf7;
+}
+
+.mmw-static-blog-page > .auto-container {
+  width: min(100%, 1450px);
+  max-width: 1450px;
+}
+
+.mmw-static-blog-intro {
+  max-width: 760px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.mmw-static-blog-intro > span,
+.mmw-static-article header > span {
+  color: #0a6d00;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.mmw-static-blog-intro h2 {
+  margin: 8px 0 10px;
+  color: #173c27;
+  font-size: clamp(27px, 3vw, 40px);
+}
+
+.mmw-static-blog-intro p {
+  color: #657269;
+}
+
+.mmw-static-blog-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 2.5vw, 32px);
+}
+
+.mmw-static-blog-card {
+  display: flex;
+  min-width: 0;
+  padding: 0 0 24px;
+  border-bottom: 3px solid #f4c600;
+  flex-direction: column;
+  background: #fff;
+  box-shadow: 0 15px 35px rgba(20, 55, 35, 0.08);
+}
+
+.mmw-static-blog-image {
+  display: block;
+  height: clamp(220px, 21vw, 320px);
+  margin-bottom: 17px;
+  overflow: hidden;
+}
+
+.mmw-static-blog-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.mmw-static-blog-card:hover .mmw-static-blog-image img {
+  transform: scale(1.035);
+}
+
+.mmw-static-blog-meta,
+.mmw-static-blog-card h3,
+.mmw-static-blog-card > p,
+.mmw-static-blog-card > .mmw-static-read-more {
+  margin-right: 22px;
+  margin-left: 22px;
+}
+
+.mmw-static-blog-meta {
+  display: flex;
+  margin-bottom: 12px;
+  justify-content: space-between;
+  gap: 12px;
+  color: #657269;
+  font-size: 11px;
+  font-weight: 750;
+  text-transform: uppercase;
+}
+
+.mmw-static-blog-meta span {
+  color: #0a6d00;
+}
+
+.mmw-static-blog-card h3 {
+  margin-bottom: 11px;
+  font-size: clamp(19px, 1.7vw, 24px);
+  line-height: 1.35;
+}
+
+.mmw-static-blog-card h3 a {
+  color: #173c27;
+}
+
+.mmw-static-blog-card > p {
+  flex: 1;
+  color: #657269;
+  line-height: 1.7;
+}
+
+.mmw-static-read-more {
+  width: fit-content;
+  margin-top: 10px;
+  padding: 9px 15px;
+  border-radius: 4px;
+  color: #fff;
+  background: #0a6d00;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.mmw-static-read-more:hover {
+  color: #173c27;
+  background: #f4c600;
+}
+
+.mmw-static-article {
+  width: min(100%, 1050px);
+  padding: clamp(24px, 5vw, 62px);
+  margin: 0 auto;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 18px 45px rgba(20, 55, 35, 0.08);
+}
+
+.mmw-static-article header {
+  margin-bottom: 28px;
+}
+
+.mmw-static-article header h2 {
+  margin: 9px 0 13px;
+  color: #173c27;
+  font-size: clamp(27px, 3vw, 41px);
+  line-height: 1.2;
+}
+
+.mmw-article-lead {
+  color: #55665b;
+  font-size: 18px;
+  line-height: 1.75;
+}
+
+.mmw-static-article-hero {
+  width: 100%;
+  max-height: 540px;
+  margin: 0 0 34px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.mmw-static-article h3 {
+  margin: 30px 0 11px;
+  color: #0a6d00;
+  font-size: clamp(21px, 2vw, 27px);
+}
+
+.mmw-static-article p,
+.mmw-static-article li {
+  color: #4f6055;
+  line-height: 1.8;
+}
+
+.mmw-static-article li {
+  margin-bottom: 7px;
+}
+
+.mmw-static-article strong {
+  color: #173c27;
+}
+
+.mmw-static-article-cta {
+  padding: clamp(22px, 4vw, 38px);
+  margin-top: 38px;
+  border-left: 4px solid #f4c600;
+  background: #edf5ee;
+}
+
+.mmw-static-article-cta h3 {
+  margin-top: 0;
+}
+
+.mmw-static-article-cta a {
+  display: inline-flex;
+  padding: 10px 17px;
+  margin-top: 7px;
+  color: #fff;
+  background: #0a6d00;
+  font-weight: 800;
+}
+
+@media (max-width: 767px) {
+  .mmw-static-blog-page,
+  .mmw-static-article-page {
+    padding: 48px 14px;
+  }
+
+  .mmw-static-blog-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .mmw-static-blog-image {
+    height: 235px;
+  }
+
+  .mmw-static-article {
+    padding: 22px 18px;
+  }
+}
+
+@media (max-width: 575px) {
+  .mmw-product-reference-header {
+    min-height: 250px;
+    padding: 35px 14px;
+  }
+
+  .mmw-product-reference-header h1 {
+    padding: 9px 13px;
+    font-size: 25px;
+  }
+
+  .mmw-product-breadcrumb-strip .breadcrumb {
+    min-height: 48px;
+  }
+
+  .mmw-product-breadcrumb-strip .breadcrumb-item,
+  .mmw-product-breadcrumb-strip .breadcrumb-item a {
+    font-size: 11px;
+  }
+}
+
+/* Shared product/location SEO section */
+.pharma-b2b-content {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(38px, 5vw, 68px) 0;
+  background: #f7f7f7;
+}
+
+.pharma-b2b-content::before {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  background-image: var(--pharma-seo-bg);
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: min(62vw, 900px) auto;
+  filter: grayscale(1);
+  opacity: 0.12;
+}
+
+.pharma-b2b-content::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.83);
+}
+
+.pharma-b2b-container {
+  width: min(100% - 40px, 1180px);
+  margin-inline: auto;
+}
+
+.pharma-b2b-text {
+  max-width: 1080px;
+}
+
+.pharma-b2b-heading {
+  margin: 22px 0 7px;
+  color: #d32620;
+  font-family: inherit;
+  font-size: clamp(20px, 2.1vw, 28px);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.pharma-b2b-heading:first-child {
+  margin-top: 0;
+}
+
+.pharma-b2b-description {
+  margin: 0;
+  color: #4a4a4a;
+  font-size: 15px;
+  line-height: 1.8;
+  text-align: left;
+}
+
+/* --- Tree-style sitemap --- */
+.mmw-sitemap-hero {
+  min-height: 190px;
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(16, 54, 78, 0.9), rgba(21, 70, 99, 0.76), rgba(20, 31, 38, 0.72)),
+    url("../images/pagebanner.jpg") center 46% / cover no-repeat;
+}
+
+.mmw-sitemap-hero h1 {
+  display: inline-block;
+  margin: 0;
+  padding: 9px 14px;
+  background: #F4C600;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.mmw-sitemap-breadcrumb {
+  border-bottom: 1px solid #e2e2e2;
+  background: #fff;
+}
+
+.mmw-sitemap-wrap {
+  width: min(calc(100% - 36px), 780px);
+  margin-inline: auto;
+}
+
+.mmw-sitemap-breadcrumb .mmw-sitemap-wrap {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  min-height: 42px;
+  color: #F4C600;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.mmw-sitemap-breadcrumb a {
+  color: #565656;
+}
+
+.mmw-sitemap-breadcrumb strong {
+  color: #F4C600;
+  font-weight: 600;
+}
+
+.mmw-sitemap-page {
+  padding: 32px 0 60px;
+  background: #f3f3f3;
+}
+
+.mmw-sitemap-page h2 {
+  margin: 0 0 18px;
+  padding: 8px 10px;
+  background: #F4C600;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+/* Tree container */
+.mmw-sitemap-tree,
+.mmw-sitemap-tree ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  position: relative;
+}
+
+.mmw-sitemap-tree {
+  padding-left: 0;
+}
+
+/* Each tree item inside a nested list gets tree connectors */
+.mmw-sitemap-tree li {
+  position: relative;
+  padding: 3px 0 3px 22px;
+}
+
+/* Vertical line connecting levels */
+.mmw-sitemap-tree li::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 8px;
+  bottom: 0;
+  width: 1px;
+  background: #bbb;
+}
+
+/* Horizontal connector from vertical line to item */
+.mmw-sitemap-tree li::after {
+  content: '';
+  position: absolute;
+  top: 11px;
+  left: 8px;
+  width: 12px;
+  height: 1px;
+  background: #bbb;
+}
+
+/* Remove vertical line extension for last child (stops at its horizontal line) */
+.mmw-sitemap-tree li:last-child::before {
+  height: 11px;
+}
+
+/* Top-level items: no tree connectors */
+.mmw-sitemap-tree > li::before,
+.mmw-sitemap-tree > li::after {
+  display: none;
+}
+.mmw-sitemap-tree > li {
+  padding: 5px 0;
+  border-bottom: 1px solid #d5d5d5;
+}
+.mmw-sitemap-tree > li:last-child {
+  border-bottom: none;
+}
+
+/* Nested lists */
+.mmw-sitemap-tree ul {
+  padding-left: 4px;
+  margin: 2px 0;
+}
+
+.mmw-sitemap-tree ul ul {
+  padding-left: 0;
+}
+
+.mmw-sitemap-tree a,
+.mmw-sitemap-tree span {
+  color: #444;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.mmw-sitemap-tree a:hover {
+  color: #F4C600;
+  text-decoration: underline;
+}
+
+/* Section headings (categories like "Guides & Processes", "Information") */
+.mmw-sitemap-tree > li > span,
+.mmw-sitemap-tree > li > a {
+  font-weight: 700;
+  font-size: 13px;
+  color: #10364e;
+}
+
+/* --- Locations grid (inside tree) --- */
+.mmw-sitemap-locations {
+  columns: 3 150px;
+  column-gap: 28px;
+  margin: 2px 0;
+}
+
+.mmw-sitemap-locations li {
+  break-inside: avoid;
+  padding: 2px 0 2px 18px;
+}
+
+.mmw-sitemap-locations li::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 4px;
+  bottom: 0;
+  width: 1px;
+  background: #bbb;
+}
+.mmw-sitemap-locations li::after {
+  content: '';
+  position: absolute;
+  top: 9px;
+  left: 4px;
+  width: 10px;
+  height: 1px;
+  background: #bbb;
+}
+.mmw-sitemap-locations li:last-child::before {
+  height: 9px;
+}
+
+/* Location carousel uses Bootstrap 4 anchors; keep controls arrow-only. */
+.mmw-city-hero-carousel .carousel-control-prev,
+.mmw-city-hero-carousel .carousel-control-next {
+  width: 7%;
+  border: 0;
+  background: transparent !important;
+  box-shadow: none !important;
+  opacity: 0.9;
+}
+
+.mmw-city-hero-carousel .carousel-control-prev:hover,
+.mmw-city-hero-carousel .carousel-control-next:hover {
+  background: transparent !important;
+  opacity: 1;
+}
+
+.mmw-city-hero-carousel .carousel-indicators li {
+  width: 12px;
+  height: 12px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: transparent;
+  opacity: 1;
+}
+
+.mmw-city-hero-carousel .carousel-indicators li.active {
+  border-color: #f4c600;
+  background: #f4c600;
+}
+
+@media (max-width: 767px) {
+  .mmw-sitemap-hero {
+    min-height: 130px;
+  }
+
+  .mmw-sitemap-hero h1 {
+    font-size: 18px;
+  }
+
+  .mmw-sitemap-locations {
+    columns: 2 120px;
+  }
+}
+
+/* Homepage-only mobile reading order and touch sliders */
+#machines .mmw-home-section-title {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: #1a3925 !important;
+  font-family: "Montserrat", sans-serif !important;
+  font-size: 25px !important;
+  font-weight: 800 !important;
+  line-height: 1.22 !important;
+  text-align: center !important;
+  background: none !important;
+}
+
+#machines .mmw-home-section-title::before,
+#machines .mmw-home-section-title::after {
+  content: "";
+  display: block;
+  flex: 0 1 62px;
+  max-width: 62px;
+  height: 2px;
+  background: #1a3925;
+}
+
+@media (max-width: 767px) {
+  #about {
+    overflow: hidden;
+  }
+
+  #about .mmw-about-split {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    grid-template-columns: none !important;
+  }
+
+  #about .mmw-company-content {
+    order: 1;
+  }
+
+  #about .mmw-about-visual {
+    order: 2;
+    margin-top: 30px;
+  }
+
+  #about .mmw-company-content,
+  #about .mmw-about-visual {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+
+  #about .mmw-company-content h2 {
+    max-width: 100%;
+    padding-inline: 8px;
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+  }
+
+  #machines .mmw-home-section-head {
+    margin-bottom: 26px;
+    text-align: center;
+  }
+
+  #machines .mmw-home-section-title {
+    gap: 10px;
+    font-size: 24px !important;
+    line-height: 1.26 !important;
+  }
+
+  #machines .mmw-home-section-title::before,
+  #machines .mmw-home-section-title::after {
+    flex-basis: 30px;
+    max-width: 30px;
+  }
+
+  #machines .mmw-product-range,
+  .cert-gallery-sec .cert-gallery-wrap,
+  .mmw-home-video-section .mv-video-grid,
+  .mmw-home-industries .mmw-industry-list,
+  .mmw-related-product-images .mmw-related-product-grid {
+    display: flex !important;
+    grid-template-columns: none !important;
+    gap: 16px !important;
+    overflow-x: auto !important;
+    overflow-y: hidden;
+    padding: 8px 7vw 24px !important;
+    scroll-padding-inline: 7vw;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  #machines .mmw-product-range::-webkit-scrollbar,
+  .cert-gallery-sec .cert-gallery-wrap::-webkit-scrollbar,
+  .mmw-home-video-section .mv-video-grid::-webkit-scrollbar,
+  .mmw-home-industries .mmw-industry-list::-webkit-scrollbar,
+  .mmw-related-product-images .mmw-related-product-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  #machines .mmw-product-card,
+  .cert-gallery-sec .cert-gallery-card,
+  .mmw-home-video-section .mv-video-box,
+  .mmw-home-industries .mmw-industry-list > article,
+  .mmw-related-product-images .mmw-related-product-item {
+    flex: 0 0 86% !important;
+    width: 86% !important;
+    max-width: 390px;
+    scroll-snap-align: center;
+  }
+
+  .mmw-related-product-images .mmw-mobile-track-controls {
+    margin-top: 0;
+  }
+
+  .cert-gallery-sec .cert-gallery-card {
+    height: auto;
+   
+  }
+
+  .cert-gallery-sec .cert-gallery-card img {
+    width: 100%;
+    height: auto;
+    max-height: 540px;
+    object-fit: contain;
+  }
+
+  .mmw-home-video-section .mv-video-box {
+    align-self: stretch;
+  }
+
+  #machines .mmw-product-content > p {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    line-clamp: 4;
+  }
+
+  .mmw-home-industries .mmw-industry-list > article > p {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+  }
+}
+
+.mmw-mobile-track-controls {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .mmw-mobile-track-controls {
+    display: flex;
+    width: min(100% - 30px, 390px);
+    min-height: 42px;
+    margin: -10px auto 20px;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .mmw-mobile-track-arrow,
+  .mmw-mobile-track-dot {
+    appearance: none;
+    border: 0;
+    cursor: pointer;
+  }
+
+  .mmw-mobile-track-arrow {
+    display: grid;
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    border: 1px solid #d8e2da;
+    border-radius: 50%;
+    place-items: center;
+    background: #fff;
+    color: #173c27;
+    font-size: 19px;
+    line-height: 1;
+    box-shadow: 0 7px 18px rgba(20, 55, 35, 0.1);
+  }
+
+  .mmw-mobile-track-arrow:hover,
+  .mmw-mobile-track-arrow:focus-visible {
+    border-color: #e2b900;
+    background: #f4c600;
+  }
+
+  .mmw-mobile-track-dots {
+    display: flex;
+    max-width: 174px;
+    padding: 5px 2px;
+    align-items: center;
+    gap: 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .mmw-mobile-track-dots::-webkit-scrollbar {
+    display: none;
+  }
+
+  .mmw-mobile-track-dot {
+    flex: 0 0 7px;
+    width: 7px;
+    height: 7px;
+    padding: 0;
+    border-radius: 50%;
+    background: #b9c6bc;
+    transition: width 0.2s ease, background-color 0.2s ease;
+  }
+
+  .mmw-mobile-track-dot.is-active {
+    flex-basis: 22px;
+    width: 22px;
+    border-radius: 8px;
+    background: #d2aa00;
+  }
+}
+
+/* Homepage location directory: separate from state/city index directories. */
+.mmw-home-locations {
+  position: relative;
+  padding: clamp(55px, 7vw, 86px) 20px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 5% 0%, rgba(244, 198, 0, 0.13), transparent 28%),
+    linear-gradient(145deg, #f5f8f5, #fff);
+}
+
+.mmw-home-locations .auto-container {
+  max-width: 1350px;
+  margin: 0 auto;
+}
+
+.mmw-home-locations .mmw-home-section-head {
+  max-width: 720px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.mmw-home-locations .mmw-home-section-head > p {
+  margin: 11px 0 0;
+  color: #617067;
+  font-size: 15px;
+}
+
+.mmw-presence-grid {
+  display: grid;
+  padding: clamp(18px, 3vw, 30px);
+  border: 1px solid #dce6de;
+  border-radius: 20px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px 18px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 22px 50px rgba(20, 55, 35, 0.09);
+}
+
+.mmw-presence-column ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.mmw-presence-column li {
+  margin: 0 0 7px;
+}
+
+.mmw-presence-column a {
+  display: flex;
+  min-height: 41px;
+  padding: 8px 11px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  align-items: center;
+  justify-content: space-between;
+  background: #f6f9f6;
+  color: #173c27;
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.mmw-presence-column a span {
+  color: #b18e00;
+}
+
+.mmw-presence-column a:hover {
+  border-color: #ead575;
+  background: #fff9dc;
+  color: #173c27;
+  transform: translateY(-1px);
+}
+
+/* Product banner based on the supplied reference: full pharma image and centered title. */
+.mmw-inner-banner.mmw-reference-product-banner {
+  min-height: clamp(255px, 31vw, 410px) !important;
+  background:
+    linear-gradient(rgba(8, 25, 16, 0.56), rgba(8, 25, 16, 0.56)),
+    var(--mmw-banner-image) center / cover no-repeat !important;
+}
+
+.mmw-inner-banner.mmw-reference-product-banner::after {
+  display: none !important;
+}
+
+.mmw-inner-banner.mmw-reference-product-banner > .auto-container {
+  display: flex !important;
+  min-height: inherit !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+}
+
+.mmw-reference-product-banner .mmw-inner-banner-content {
+  display: flex;
+  max-width: 1000px !important;
+  align-items: center;
+  flex-direction: column;
+}
+
+.mmw-reference-product-banner .mmw-inner-banner-content > span {
+  margin-bottom: 12px !important;
+  color: #fff !important;
+  background: #F4C600 !important;
+}
+
+.mmw-reference-product-banner .mmw-inner-banner-content h1 {
+  width: fit-content !important;
+  padding: 10px 20px !important;
+  color: #fff !important;
+  background: #F4C600 !important;
+  font-size: clamp(25px, 3.3vw, 46px) !important;
+  line-height: 1.16 !important;
+}
+
+.mmw-reference-product-banner .mmw-inner-banner-content .breadcrumb {
+  margin-top: 16px !important;
+  background: rgba(255, 255, 255, 0.93) !important;
+}
+
+.mmw-reference-product-banner .mmw-banner-product-visual {
+  display: none !important;
+}
+
+.mmw-product-profile .mmw-content-keyword {
+  color: #142d1d;
+  font-weight: 800;
+}
+
+@media (max-width: 575px) {
+  .mmw-inner-banner.mmw-reference-product-banner {
+    min-height: 270px !important;
+  }
+
+  .mmw-reference-product-banner .mmw-inner-banner-content h1 {
+    padding: 9px 13px !important;
+    font-size: 25px !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .mmw-home-locations {
+    padding: 50px 14px;
+  }
+
+  .mmw-presence-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+  }
+
+  .mmw-presence-column a {
+    min-height: 38px;
+    padding: 7px 9px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 420px) {
+  #machines .mmw-home-section-title {
+    display: block !important;
+    font-size: 22px !important;
+  }
+
+  #machines .mmw-home-section-title::before,
+  #machines .mmw-home-section-title::after {
+    width: 72px;
+    max-width: 72px;
+    margin: 10px auto 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .pharma-b2b-container {
+    width: min(100% - 28px, 1180px);
+  }
+
+  .pharma-b2b-content::before {
+    background-position: center;
+    background-size: cover;
+    opacity: 0.08;
+  }
+}
+
+.mmw-product-range .mmw-product-card.is-hidden,
+.mmw-product-range .mmw-product-card[hidden] {
+  display: none !important;
+}
+
+/* Compact products listing: 3 cards per row with linked image/title/card. */
+.mmw-products-page .mmw-products-simple-list {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 28px !important;
+  margin: 0 !important;
+}
+
+.mmw-products-page .mmw-products-simple-list > .mmw-product-card {
+  width: 100% !important;
+  max-width: none !important;
+  padding: 0 !important;
+  flex: none !important;
+}
+
+.mmw-products-page .mmw-products-simple-card {
+  display: flex !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  flex-direction: column !important;
+  cursor: pointer;
+}
+
+.mmw-products-page .mmw-products-simple-image {
+  height: 230px !important;
+}
+
+.mmw-products-page .mmw-products-simple-image img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+}
+
+.mmw-products-page .mmw-products-simple-body {
+  display: flex !important;
+  flex: 1 1 auto !important;
+  flex-direction: column !important;
+  min-height: 0 !important;
+  padding: 22px !important;
+}
+
+.mmw-products-page .mmw-products-simple-body span,
+.mmw-product-info > span {
+  display: none !important;
+}
+
+.mmw-products-page .mmw-products-simple-body h3,
+.mmw-products-page .mmw-products-simple-body h5 {
+  min-height: 0 !important;
+  margin-bottom: 10px !important;
+  padding: 0 !important;
+  color: #101813 !important;
+  background: transparent !important;
+  font-size: 18px !important;
+  font-weight: 900 !important;
+  line-height: 1.35 !important;
+  text-transform: none !important;
+}
+
+.mmw-products-page .mmw-products-simple-body h3 a,
+.mmw-products-page .mmw-products-simple-body h5 a {
+  display: inline !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  color: inherit !important;
+  background: transparent !important;
+  border: 0 !important;
+  font-size: inherit !important;
+  font-weight: inherit !important;
+  line-height: inherit !important;
+  text-transform: none !important;
+}
+
+.mmw-products-page .mmw-products-simple-body p {
+  display: -webkit-box !important;
+  min-height: 66px;
+  margin-bottom: 18px !important;
+  overflow: hidden !important;
+  color: #42554a !important;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.mmw-products-page .mmw-products-simple-actions {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px !important;
+  margin-top: auto !important;
+}
+
+.mmw-products-page .mmw-products-simple-actions a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 44px !important;
+  padding: 10px 12px !important;
+  color: #ffffff !important;
+  background: #123421 !important;
+  border: 1px solid #123421 !important;
+  font-size: 12px !important;
+  font-weight: 900 !important;
+  line-height: 1.1 !important;
+  text-align: center !important;
+  text-transform: uppercase !important;
+}
+
+.mmw-products-page .mmw-products-simple-actions .mmw-products-enquiry-btn {
+  color: #123421 !important;
+  background: #f4c600 !important;
+  border-color: #f4c600 !important;
+}
+
+.mmw-product-thumb-link {
+  display: block;
+}
+
+.mmw-related-product-card {
+  cursor: pointer;
+}
+
+.mmw-related-product-body h3,
+.mmw-related-product-body h5 {
+  color: #101813 !important;
+  background: transparent !important;
+}
+
+.mmw-related-product-body h3 a,
+.mmw-related-product-body h5 a {
+  color: inherit !important;
+}
+
+@media (max-width: 991px) {
+  .mmw-products-page .mmw-products-simple-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 575px) {
+  .mmw-products-page .mmw-products-simple-list {
+    grid-template-columns: 1fr !important;
+  }
+
+  .mmw-products-page .mmw-products-simple-image {
+    height: 210px !important;
+  }
+
+  .mmw-products-page .mmw-products-simple-actions {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Unified page banners: home excluded, inner/product pages share one layout. */
+.mmw-inner-banner:not(.mmw-machine-hero),
+.mmw-products-hero,
+.mmw-product-details-section {
+  position: relative !important;
+  isolation: isolate !important;
+  overflow: hidden !important;
+  background:
+    radial-gradient(circle at 82% 30%, rgba(244, 198, 0, 0.16), transparent 27%),
+    radial-gradient(circle at 18% 70%, rgba(255, 255, 255, 0.08), transparent 30%),
+    linear-gradient(116deg, rgba(180, 211, 171, 0.88) 0 51%, rgba(13, 17, 15, 0.82) 51% 53.5%, rgba(244, 251, 245, 0.88) 53.5% 100%),
+    url("../images/process/pharma-packaging-products-banner.fast.webp") right center / cover no-repeat !important;
+}
+
+.mmw-inner-banner:not(.mmw-machine-hero),
+.mmw-products-hero {
+  display: flex !important;
+  align-items: center !important;
+ 
+}
+
+.mmw-inner-banner:not(.mmw-machine-hero)::before,
+.mmw-products-hero::before,
+.mmw-product-details-section::before {
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: -1 !important;
+  content: "" !important;
+  background:
+    linear-gradient(90deg, rgba(13, 14, 13, 0.045) 1px, transparent 1px) 0 0 / 54px 54px,
+    linear-gradient(rgba(10, 15, 12, 0.04) 1px, transparent 1px) 0 0 / 54px 54px !important;
+  opacity: 0.9 !important;
+  animation: mmwUnifiedBannerGrid 18s linear infinite !important;
+}
+
+.mmw-inner-banner:not(.mmw-machine-hero)::after {
+  position: absolute !important;
+  top: 50% !important;
+  right: clamp(18px, 7vw, 116px) !important;
+  bottom: auto !important;
+  left: auto !important;
+  z-index: 0 !important;
+  width: clamp(260px, 34vw, 560px) !important;
+  height: clamp(190px, 24vw, 360px) !important;
+  content: "" !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+
+  transform: translateY(-50%) !important;
+  animation: mmwUnifiedImageFloat 6s ease-in-out infinite alternate !important;
+}
+
+.mmw-inner-banner.mmw-products-hero::after {
+  display: none !important;
+}
+
+.mmw-inner-banner.mmw-products-hero {
+  background:
+    radial-gradient(circle at 82% 30%, rgba(244, 198, 0, 0.16), transparent 27%),
+    radial-gradient(circle at 18% 70%, rgba(255, 255, 255, 0.08), transparent 30%),
+    linear-gradient(116deg, rgba(180, 211, 171, 0.88) 0 51%, rgba(13, 17, 15, 0.82) 51% 53.5%, rgba(244, 251, 245, 0.88) 53.5% 100%) !important;
+}
+
+.mmw-inner-banner:not(.mmw-machine-hero) .auto-container {
+  position: relative !important;
+  z-index: 2 !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 0.94fr) minmax(340px, 1.06fr) !important;
+  align-items: center !important;
+  gap: clamp(24px, 4vw, 72px) !important;
+}
+
+.mmw-products-hero .auto-container {
+  position: relative !important;
+  z-index: 2 !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 0.94fr) minmax(340px, 1.06fr) !important;
+  align-items: center !important;
+  gap: clamp(24px, 4vw, 72px) !important;
+  text-align: left !important;
+}
+
+.mmw-inner-banner-content {
+  position: relative !important;
+  z-index: 2 !important;
+  width: 100% !important;
+  max-width: 760px !important;
+}
+
+.mmw-banner-product-visual {
+  position: relative !important;
+  z-index: 2 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: clamp(190px, 24vw, 360px) !important;
+  pointer-events: none !important;
+}
+
+.mmw-banner-product-visual img {
+  display: block !important;
+  width: auto !important;
+  max-width: 100% !important;
+  height: auto !important;
+  max-height: clamp(180px, 22vw, 340px) !important;
+  object-fit: contain !important;
+  filter: drop-shadow(0 12px 40px rgba(0, 0, 0, 0.30)) !important;
+  animation: mmwUnifiedImageFloat 6s ease-in-out infinite alternate !important;
+}
+
+.mmw-products-hero .mmw-banner-product-visual img {
+  animation: none !important;
+  transform: none !important;
+}
+
+.mmw-inner-banner-content > span,
+.mmw-product-detail-copy > span {
+  display: inline-flex !important;
+  align-items: center !important;
+  min-height: 30px !important;
+  margin-bottom: 14px !important;
+  padding: 7px 15px !important;
+  border-radius: 0 !important;
+  color: #123421 !important;
+  background: #f4c600 !important;
+  font-size: 11px !important;
+  font-weight: 900 !important;
+  letter-spacing: 0.7px !important;
+  line-height: 1.1 !important;
+  text-transform: uppercase !important;
+}
+
+.mmw-inner-banner-content h1,
+.mmw-product-detail-copy h1 {
+  display: block !important;
+  width: 100% !important;
+  max-width: 820px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #123421 !important;
+  background: none !important;
+
+  font-weight: 900 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.08 !important;
+  text-shadow: none !important;
+  text-transform: none !important;
+}
+
+.mmw-inner-banner-content h1 {
+  color: #ffffff !important;
+}
+
+.mmw-inner-banner-content h1::before,
+.mmw-inner-banner-content h1::after {
+  display: none !important;
+}
+
+.mmw-inner-banner-content .breadcrumb,
+.mmw-product-detail-copy .breadcrumb {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  width: fit-content !important;
+  max-width: 100% !important;
+  margin: 20px 0 0 !important;
+  padding: 9px 14px !important;
+  border: 1px solid rgba(26, 57, 37, 0.14) !important;
+  border-radius: 0 !important;
+  background: rgba(255, 255, 255, 0.72) !important;
+}
+
+.mmw-inner-banner-content .breadcrumb-item,
+.mmw-inner-banner-content .breadcrumb-item a,
+.mmw-product-detail-copy .breadcrumb-item,
+.mmw-product-detail-copy .breadcrumb-item a {
+  color: #1a3925 !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+}
+
+.mmw-inner-banner-content .breadcrumb-item.active,
+.mmw-inner-banner-content .breadcrumb-item + .breadcrumb-item::before,
+.mmw-product-detail-copy .breadcrumb-item.active,
+.mmw-product-detail-copy .breadcrumb-item + .breadcrumb-item::before {
+  color: #8a7100 !important;
+}
+
+.mmw-product-details-section {
+  padding: 0 !important;
+}
+
+.mmw-product-details-section > .auto-container {
+  width: min(100%, 1440px) !important;
+  max-width: 1440px !important;
+  margin: 0 auto !important;
+  padding: 0 clamp(20px, 4vw, 64px) !important;
+}
+
+.mmw-product-detail-card {
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.mmw-product-detail-banner {
+  display: grid !important;
+  grid-template-columns: minmax(0, 0.94fr) minmax(420px, 1.06fr) !important;
+  align-items: center !important;
+  gap: clamp(26px, 4vw, 72px) !important;
+  min-height: clamp(360px, 38vw, 520px) !important;
+  padding: clamp(46px, 6vw, 82px) 0 !important;
+}
+
+.mmw-product-detail-copy {
+  align-self: center !important;
+  justify-content: center !important;
+  max-width: 760px !important;
+}
+
+.mmw-product-detail-actions {
+  gap: 14px !important;
+  margin-top: 24px !important;
+}
+
+.mmw-product-detail-actions .mmw-product-enquiry,
+.mmw-product-detail-actions .mmw-product-video {
+  min-width: 150px !important;
+  min-height: 50px !important;
+  border-radius: 0 !important;
+  clip-path: polygon(12px 0, 100% 0, calc(100% - 12px) 100%, 0 100%) !important;
+}
+
+.mmw-product-detail-actions .mmw-product-video {
+  color: #123421 !important;
+  background: #ffffff !important;
+  border: 1px solid rgba(26, 57, 37, 0.18) !important;
+}
+
+.mmw-product-detail-image {
+  align-self: center !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 0 !important;
+  overflow: visible !important;
+}
+
+.mmw-product-detail-image a {
+  display: block !important;
+  width: min(112%, 820px) !important;
+  max-width: none !important;
+  overflow: visible !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+  transform: none !important;
+}
+
+.mmw-product-detail-image img {
+  display: block !important;
+  width: 100% !important;
+  height: clamp(280px, 31vw, 500px) !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  filter: none !important;
+}
+
+@media (max-width: 991px) {
+  .mmw-inner-banner:not(.mmw-machine-hero) .auto-container,
+  .mmw-products-hero .auto-container,
+  .mmw-product-detail-banner {
+    grid-template-columns: 1fr !important;
+  }
+
+  .mmw-inner-banner:not(.mmw-machine-hero)::after {
+    right: -70px !important;
+    opacity: 0.28 !important;
+  }
+
+  .mmw-product-detail-banner {
+    min-height: 0 !important;
+    padding: 42px 0 !important;
+  }
+
+  .mmw-banner-product-visual {
+    justify-content: flex-start !important;
+    min-height: auto !important;
+    padding-top: 16px !important;
+  }
+
+  .mmw-banner-product-visual img {
+    max-height: clamp(140px, 30vw, 260px) !important;
+  }
+
+  .mmw-product-detail-image {
+    order: 0 !important;
+  }
+
+  .mmw-product-detail-image a {
+    width: min(100%, 680px) !important;
+  }
+
+  .mmw-product-detail-image img {
+    height: clamp(240px, 54vw, 380px) !important;
+  }
+}
+
+@media (max-width: 575px) {
+  .mmw-inner-banner:not(.mmw-machine-hero) {
+    min-height: 220px !important;
+    padding: 34px 0 !important;
+  }
+
+  .mmw-products-hero {
+    min-height: 0 !important;
+    padding: 18px 0 !important;
+  }
+
+  .mmw-inner-banner-content h1,
+  .mmw-product-detail-copy h1 {
+    font-size: 29px !important;
+  }
+
+  .mmw-products-hero .mmw-inner-banner-content {
+    text-align: left !important;
+  }
+
+  .mmw-products-hero .mmw-inner-banner-content h1 {
+    justify-content: flex-start !important;
+  }
+
+  .mmw-products-hero .mmw-inner-banner-content .breadcrumb {
+    justify-content: flex-start !important;
+    margin-left: 0 !important;
+  }
+
+  .mmw-banner-product-visual {
+    justify-content: flex-start !important;
+    min-height: auto !important;
+    padding-top: 0 !important;
+  }
+
+  .mmw-product-details-section > .auto-container {
+    padding: 0 16px !important;
+  }
+
+  .mmw-product-detail-actions {
+    flex-direction: column !important;
+  }
+
+  .mmw-product-detail-actions .mmw-product-enquiry,
+  .mmw-product-detail-actions .mmw-product-video {
+    width: 100% !important;
+  }
+}
+
+@keyframes mmwUnifiedBannerGrid {
+  to {
+    background-position: 54px 54px, 54px 54px;
+  }
+}
+
+@keyframes mmwUnifiedImageFloat {
+  from {
+    transform: translateY(-50%) scale(0.98);
+  }
+  to {
+    transform: translateY(-50%) scale(1.04);
+  }
+}
+
+@keyframes mmwStaticBannerCircleSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes mmwStaticBannerCircleSpinReverse {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+.mmw-about-why-image {
+  position: relative;
+  margin: 0 0 22px;
+  padding: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at 18% 18%, rgba(244, 198, 0, 0.2), transparent 28%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.06));
+  box-shadow: 0 24px 55px rgba(0, 0, 0, 0.22);
+  overflow: hidden;
+}
+
+.mmw-about-why-image::before,
+.mmw-about-why-image::after {
+  position: absolute;
+  content: "";
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.mmw-about-why-image::before {
+  width: 170px;
+  height: 170px;
+  right: -52px;
+  top: -56px;
+  border: 2px dashed rgba(244, 198, 0, 0.46);
+  animation: mmwStaticBannerCircleSpin 18s linear infinite;
+}
+
+.mmw-about-why-image::after {
+  width: 110px;
+  height: 110px;
+  left: -34px;
+  bottom: -38px;
+  border: 2px dashed rgba(255, 255, 255, 0.3);
+  animation: mmwStaticBannerCircleSpinReverse 22s linear infinite;
+}
+
+.mmw-about-why-image img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  min-height: 320px;
+  object-fit: contain;
+  border-radius: 14px;
+  background: rgba(246, 250, 246, 0.92);
+}
+
+@media (max-width: 991px) {
+  .mmw-about-why-image img {
+    min-height: 240px;
+  }
+}
+
+/* Static page banners only: centered text with pharma-themed CSS animation. */
+.mmw-inner-banner.mmw-static-page-banner,
+.mmw-products-hero.mmw-static-page-banner {
+  min-height: clamp(240px, 30vw, 360px) !important;
+  padding: clamp(54px, 7vw, 92px) 0 !important;
+  background:
+    radial-gradient(circle at 16% 24%, rgba(244, 198, 0, 0.2), transparent 24%),
+    radial-gradient(circle at 84% 76%, rgba(12, 48, 28, 0.3), transparent 28%),
+    linear-gradient(116deg, rgba(208, 230, 213, 0.92) 0%, rgba(225, 239, 226, 0.92) 46%, rgba(188, 214, 196, 0.92) 100%),
+    url("../images/process/pharma-packaging-products-banner.fast.webp") right center / cover no-repeat !important;
+}
+
+.mmw-inner-banner.mmw-static-page-banner::before,
+.mmw-products-hero.mmw-static-page-banner::before {
+  position: absolute !important;
+  top: -72px !important;
+  left: -76px !important;
+  z-index: 0 !important;
+  display: block !important;
+  width: clamp(190px, 23vw, 340px) !important;
+  height: clamp(190px, 23vw, 340px) !important;
+  content: "" !important;
+  border: 2px dashed rgba(20, 67, 39, 0.26) !important;
+  border-radius: 50% !important;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(244, 198, 0, 0.46) 0 7px, transparent 8px),
+    radial-gradient(circle at 26% 28%, rgba(20, 67, 39, 0.28) 0 6px, transparent 7px),
+    radial-gradient(circle at 74% 28%, rgba(244, 198, 0, 0.42) 0 6px, transparent 7px),
+    radial-gradient(circle at 28% 74%, rgba(244, 198, 0, 0.38) 0 6px, transparent 7px),
+    radial-gradient(circle at 74% 74%, rgba(20, 67, 39, 0.26) 0 6px, transparent 7px),
+    conic-gradient(from 0deg, rgba(20, 67, 39, 0.14), transparent 18%, rgba(244, 198, 0, 0.18), transparent 54%, rgba(20, 67, 39, 0.14)) !important;
+  animation: mmwPharmaCornerOrbit 24s linear infinite !important;
+}
+
+
+.mmw-inner-banner.mmw-static-page-banner .auto-container,
+.mmw-products-hero.mmw-static-page-banner .auto-container {
+  position: relative !important;
+  z-index: 2 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: auto !important;
+  text-align: center !important;
+}
+
+.mmw-inner-banner.mmw-static-page-banner .auto-container::before,
+.mmw-products-hero.mmw-static-page-banner .auto-container::before,
+.mmw-inner-banner.mmw-static-page-banner .auto-container::after,
+.mmw-products-hero.mmw-static-page-banner .auto-container::after {
+  display: none !important;
+  content: none !important;
+}
+
+.mmw-inner-banner.mmw-static-page-banner .mmw-inner-banner-content,
+.mmw-products-hero.mmw-static-page-banner .mmw-inner-banner-content {
+  width: min(100%, 940px) !important;
+  max-width: 940px !important;
+  margin: 0 auto !important;
+  text-align: center !important;
+}
+
+.mmw-inner-banner.mmw-static-page-banner .mmw-inner-banner-content > span,
+.mmw-products-hero.mmw-static-page-banner .mmw-inner-banner-content > span {
+  margin-right: auto !important;
+  margin-left: auto !important;
+  border-radius: 999px !important;
+}
+
+.mmw-inner-banner.mmw-static-page-banner .mmw-inner-banner-content h1,
+.mmw-products-hero.mmw-static-page-banner .mmw-inner-banner-content h1 {
+  max-width: 900px !important;
+  margin-right: auto !important;
+  margin-left: auto !important;
+  color: #123421 !important;
+  text-align: center !important;
+}
+
+.mmw-inner-banner.mmw-static-page-banner .breadcrumb,
+.mmw-products-hero.mmw-static-page-banner .breadcrumb {
+  justify-content: center !important;
+  margin-right: auto !important;
+  margin-left: auto !important;
+  border-radius: 999px !important;
+  background: rgba(255, 255, 255, 0.76) !important;
+}
+
+.mmw-inner-banner.mmw-static-page-banner .mmw-inner-banner-content::after,
+.mmw-products-hero.mmw-static-page-banner .mmw-inner-banner-content::after {
+  display: block !important;
+  width: 90px !important;
+  height: 5px !important;
+  margin: 18px auto 0 !important;
+  content: "" !important;
+  border-radius: 999px !important;
+  background: linear-gradient(90deg, transparent, #f4c600, transparent) !important;
+  animation: mmwPharmaPulseLine 2.4s ease-in-out infinite alternate !important;
+}
+
+@media (max-width: 767px) {
+  .mmw-inner-banner.mmw-static-page-banner,
+  .mmw-products-hero.mmw-static-page-banner {
+    min-height: 230px !important;
+    padding: 46px 0 !important;
+  }
+
+  .mmw-inner-banner.mmw-static-page-banner::before,
+  .mmw-products-hero.mmw-static-page-banner::before {
+    opacity: 0.42 !important;
+  }
+
+  .mmw-inner-banner.mmw-static-page-banner::after,
+  .mmw-products-hero.mmw-static-page-banner::after {
+    opacity: 0.5 !important;
+  }
+
+  .mmw-inner-banner.mmw-static-page-banner .mmw-inner-banner-content h1,
+  .mmw-products-hero.mmw-static-page-banner .mmw-inner-banner-content h1 {
+    font-size: 18px !important;
+  }
+}
+
+@keyframes mmwPharmaCornerOrbit {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes mmwPharmaCornerOrbitReverse {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+@keyframes mmwPharmaPulseLine {
+  from {
+    width: 64px;
+    opacity: 0.62;
+  }
+  to {
+    width: 128px;
+    opacity: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .mmw-inner-banner.mmw-static-page-banner::before,
+  .mmw-products-hero.mmw-static-page-banner::before,
+  .mmw-inner-banner.mmw-static-page-banner::after,
+  .mmw-products-hero.mmw-static-page-banner::after {
+    width: 170px !important;
+    height: 170px !important;
+    opacity: 0.34 !important;
+  }
+
+  .mmw-gallery-image {
+    max-width: 92vw !important;
+    max-height: 78vh !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mmw-inner-banner.mmw-static-page-banner::before,
+  .mmw-inner-banner.mmw-static-page-banner::after,
+  .mmw-products-hero.mmw-static-page-banner::before,
+  .mmw-products-hero.mmw-static-page-banner::after,
+  .mmw-inner-banner.mmw-static-page-banner .mmw-inner-banner-content::after,
+  .mmw-products-hero.mmw-static-page-banner .mmw-inner-banner-content::after,
+  .mmw-about-why-image::before,
+  .mmw-about-why-image::after {
+    animation: none !important;
+  }
+
+  .mmw-gallery-overlay,
+  .mmw-gallery-close,
+  .mmw-products-page .mmw-products-simple-card,
+  .mmw-product-gallery .mmw-product-main-image img {
+    transition: none !important;
+  }
+
+  .mmw-three-bg {
+    display: none !important;
+  }
+}

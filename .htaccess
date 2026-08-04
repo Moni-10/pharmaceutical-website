@@ -1,0 +1,4 @@
+RewriteEngine On
+
+RewriteCond %{HTTP_HOST} ^pharmaceuticalfoilprintingmachine\.com$ [NC]
+RewriteRule ^(.*)$ https://www.pharmaceuticalfoilprintingmachine.com/$1 [L,R=301]

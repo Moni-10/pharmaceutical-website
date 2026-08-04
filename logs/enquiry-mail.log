@@ -1,0 +1,10 @@
+[2026-06-25 12:33:09] MMW-20260625-123307-3B503 failed for info@pharmaceuticalfoilprintingmachine.com | error={"type":2,"message":"mail(): Failed to connect to mailserver at \"localhost\" port 25, verify your \"SMTP\" and \"smtp_port\" setting in php.ini or use ini_set()","file":"C:\\xampp\\htdocs\\pharma\\sendmail.php","line":182}
+[2026-06-25 12:33:12] MMW-20260625-123307-3B503 failed for info@mohindraroto.com | error={"type":2,"message":"mail(): Failed to connect to mailserver at \"localhost\" port 25, verify your \"SMTP\" and \"smtp_port\" setting in php.ini or use ini_set()","file":"C:\\xampp\\htdocs\\pharma\\sendmail.php","line":182}
+[2026-06-30 05:34:20] MMW-20260630-053420-E3E8B sent to info@pharmaceuticalfoilprintingmachine.com
+[2026-06-30 05:34:21] MMW-20260630-053420-E3E8B sent to info@mohindraroto.com
+[2026-06-30 05:42:00] MMW-20260630-054159-91B55 sent to info@pharmaceuticalfoilprintingmachine.com
+[2026-06-30 05:42:00] MMW-20260630-054159-91B55 sent to info@mohindraroto.com
+[2026-06-30 07:07:33] MMW-20260630-070733-E1E83 sent to info@pharmaceuticalfoilprintingmachine.com
+[2026-06-30 07:07:33] MMW-20260630-070733-E1E83 sent to info@mohindraroto.com
+[2026-07-04 07:16:24] MMW-20260704-071624-01BEF sent to info@pharmaceuticalfoilprintingmachine.com
+[2026-07-04 07:16:24] MMW-20260704-071624-01BEF sent to info@mohindraroto.com
